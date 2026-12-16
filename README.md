@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/industrial-ml-benchmarks/tree/main/soft-sensor-synthetic
+
 # Steelmaking soft sensors and steel fatigue (C05)
 
 ## Industrial problem
